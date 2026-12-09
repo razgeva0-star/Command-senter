@@ -1,141 +1,186 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101827">
-<title>מרכז שליטה | ניהול ופיקוד</title>
-<link rel="manifest" href="manifest.webmanifest">
+<title>מרכז השליטה</title>
+
+<link rel="icon" type="image/png" href="file_0000000080a08210b1ffa2444925d071.png">
+<link rel="apple-touch-icon" href="file_0000000080a08210b1ffa2444925d071.png">
+
 <style>
-:root{--bg:#f3f6fb;--card:#fff;--ink:#142033;--muted:#68758a;--navy:#101827;--blue:#2563eb;--blue2:#eaf1ff;--line:#e3e9f2;--green:#16834a;--amber:#b76b00;--red:#c43d3d;--shadow:0 8px 24px rgba(16,24,39,.07)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
-header{background:linear-gradient(135deg,#101827,#1d3765);color:#fff;padding:22px 18px 18px;border-radius:0 0 24px 24px}
-.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:12px;letter-spacing:1.4px;color:#b9cdfa;font-weight:800}.title{font-size:25px;font-weight:850;margin:5px 0}.sub{color:#d1dcf2;font-size:13px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:18px}.stat{background:#ffffff17;border:1px solid #ffffff20;border-radius:14px;padding:11px}.stat b{display:block;font-size:22px}.stat span{font-size:11px;color:#d1dcf2}
-main{max-width:760px;margin:auto;padding:14px 14px 100px}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:14px 0}.tab{border:0;border-radius:12px;background:#e7edf7;color:#44536b;padding:10px 4px;font-weight:750;font-size:12px}.tab.active{background:var(--navy);color:white}
-.panel{display:none}.panel.active{display:block}.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:16px 2px 10px}.sectionhead h2{font-size:19px;margin:0}.muted{color:var(--muted);font-size:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:14px;margin:10px 0;box-shadow:var(--shadow)}
-.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.pill{border-radius:999px;padding:5px 9px;font-size:11px;font-weight:800;background:var(--blue2);color:var(--blue)}
-.progress{height:8px;background:#e8edf5;border-radius:9px;overflow:hidden;margin:10px 0}.progress>i{display:block;height:100%;background:var(--blue);width:0}
-.task{display:flex;gap:10px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line)}.task:last-child{border:0}.task input{width:19px;height:19px;accent-color:var(--blue);margin-top:1px}.task.done span{text-decoration:line-through;color:#8994a5}
-label{display:block;font-size:12px;font-weight:750;color:#526078;margin:10px 0 5px}input[type=text],input[type=date],input[type=time],select,textarea{width:100%;border:1px solid #d9e1ed;border-radius:11px;padding:11px;background:#fff;color:var(--ink);font:inherit;font-size:14px}textarea{min-height:85px;resize:vertical}
-button.primary,button.secondary,button.danger{border:0;border-radius:11px;padding:11px 14px;font:inherit;font-weight:750;cursor:pointer}button.primary{background:var(--blue);color:#fff}button.secondary{background:#eaf0fa;color:#29405f}button.danger{background:#fff0f0;color:var(--red)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.day h3{margin:0 0 7px;font-size:15px}.day{border-right:3px solid var(--blue);padding-right:12px;margin:15px 0}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px}.smallstat{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:10px}.smallstat b{display:block;font-size:18px}.smallstat span{font-size:11px;color:var(--muted)}
-.notice{background:#eef4ff;border:1px solid #d6e4ff;color:#27446e;border-radius:13px;padding:12px;font-size:13px;line-height:1.5}
-footer{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:9px max(14px,env(safe-area-inset-right)) calc(9px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:5}
-footer button{max-width:760px;width:100%}
-.empty{color:var(--muted);font-size:13px;padding:10px 0}
-@media(min-width:600px){main{padding-top:22px}.tabs{grid-template-columns:repeat(6,1fr)}}
+*{box-sizing:border-box}
+body{margin:0;background:#101827;color:white;font-family:Arial,sans-serif}
+header{padding:25px;background:#172b4d}
+h1{margin:0 0 10px}
+main{padding:15px;max-width:700px;margin:auto}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+button{background:#2563eb;color:white;border:0;border-radius:10px;padding:12px;cursor:pointer}
+.card{background:#1e293b;padding:16px;border-radius:15px;margin:12px 0}
+label{display:block;padding:12px 0;border-bottom:1px solid #334155}
+input[type=checkbox]{accent-color:#2563eb;width:20px;height:20px}
+textarea,input[type=text],input[type=date]{width:100%;padding:12px;background:#fff;color:#111;border:0;border-radius:8px;margin:8px 0;font-size:16px}
+textarea{min-height:90px}
+small{color:#93c5fd}
+section{display:none}
+section.active{display:block}
+progress{width:100%;accent-color:#2563eb}
 </style>
 </head>
 <body>
 <header>
- <div class="top"><div><div class="brand">COMMAND CENTER</div><div class="title">מרכז השליטה שלי</div><div class="sub">ניהול כוח אדם · אחזקה · משימות</div></div><div style="font-size:30px">▣</div></div>
- <div class="stats"><div class="stat"><b>45</b><span>ימי החלפה</span></div><div class="stat"><b>5</b><span>כלי טיס במעקב</span></div><div class="stat"><b>10–15</b><span>חיילים</span></div></div>
+<small>COMMAND CENTER</small>
+<h1>מרכז השליטה שלי</h1>
+<div id="date"></div>
 </header>
 <main>
- <nav class="tabs" id="tabs">
-  <button class="tab active" data-tab="home">בית</button><button class="tab" data-tab="daily">יומי</button><button class="tab" data-tab="week">שבועי</button><button class="tab" data-tab="aircraft">מסוקים</button><button class="tab" data-tab="team">כוח אדם</button><button class="tab" data-tab="notes">הערות</button>
- </nav>
- <section id="home" class="panel active">
-  <div class="sectionhead"><h2>תמונת מצב</h2><span class="pill" id="todayLabel"></span></div>
-  <div class="grid2">
-   <div class="smallstat"><b id="dailyCount">0/8</b><span>משימות יומיות</span></div>
-   <div class="smallstat"><b id="weekCount">0</b><span>משימות שבועיות שסומנו</span></div>
-   <div class="smallstat"><b id="peopleCount">0</b><span>חיילים ברשימה</span></div>
-   <div class="smallstat"><b id="notesCount">0</b><span>תזכורות פעילות</span></div>
-  </div>
-  <div class="card"><div class="row"><b>הדגשים הקבועים</b><span class="pill">כל יום בבסיס</span></div>
-   <p class="muted">דוח 1 לכל החיילים · נוכחות ודיגום · תורנויות · תמונת מצב אחזקה · חצימות לפי הנוהל · סגירת יום.</p>
-   <button class="primary" onclick="showTab('daily')">פתיחת צ'קליסט יומי</button>
-  </div>
-  <div class="notice"><b>שגרת בסיס:</b> ראשון עד חמישי בבסיס. חמישי יציאה הביתה, ראשון חזרה. לפני היציאה: תיעוד משימות פתוחות, תורנויות וכיסוי מוסכם להמשך.</div>
-  <div class="card"><b>תאריך חשוב</b><div style="font-size:23px;font-weight:850;color:var(--blue);margin:6px 0">14/12/2026</div><span class="muted">בדיקת קובץ המטווחים במחשב וזיהוי הבאים בתור, לפי הרשימה שהועברה.</span></div>
- </section>
- <section id="daily" class="panel">
-  <div class="sectionhead"><h2>צ'קליסט יומי</h2><span class="pill" id="dailyPill">0/8</span></div>
-  <div class="progress"><i id="dailyBar"></i></div>
-  <div class="card" id="dailyList"></div>
-  <div class="actions"><button class="secondary" onclick="resetDaily()">איפוס ליום הבא</button></div>
-  <div class="notice" style="margin-top:12px"><b>שלוש נקודות בקרה:</b><br>בוקר – דוח 1, נוכחות ותורנויות.<br>אמצע יום – מעקב התקדמות וחסמים.<br>סוף יום – עדכון משימות פתוחות ותכנון למחר.</div>
- </section>
- <section id="week" class="panel">
-  <div class="sectionhead"><h2>תוכנית שבועית</h2><span class="pill" id="weekPill">0 הושלמו</span></div>
-  <div id="weekList"></div>
-  <div class="actions"><button class="secondary" onclick="resetWeek()">איפוס שבוע חדש</button></div>
- </section>
- <section id="aircraft" class="panel">
-  <div class="sectionhead"><h2>מעקב חמשת המסוקים</h2><span class="pill">ניהולי בלבד</span></div>
-  <div class="notice">השתמש בשדות אלה רק לתיאומים וחסמים כלליים. מידע טכני, כשירות, תוקפים וחתימות נשארים במערכות הרשמיות ובהתאם להרשאות.</div>
-  <div id="aircraftList"></div>
- </section>
- <section id="team" class="panel">
-  <div class="sectionhead"><h2>ניהול כוח אדם</h2><span class="pill">עד 15 חיילים</span></div>
-  <div class="card">
-   <label>שם החייל</label><input id="personName" type="text" placeholder="שם או מזהה פנימי מאושר">
-   <label>תחום אחריות / תפקיד</label><input id="personRole" type="text" placeholder="תחום אחריות">
-   <label>סטטוס קמפוס</label><select id="personCampus"><option>לא נבדק</option><option>בתהליך</option><option>הושלם</option><option>נדרש טיפול</option></select>
-   <label>תורנות קרובה</label><input id="personDuty" type="text" placeholder="מועד / הערה">
-   <button class="primary" style="width:100%;margin-top:12px" onclick="addPerson()">הוספת חייל</button>
-  </div>
-  <div id="peopleList"></div>
- </section>
- <section id="notes" class="panel">
-  <div class="sectionhead"><h2>הערות ותזכורות</h2><span class="pill">נשמר במכשיר</span></div>
-  <div class="card">
-   <label>תזכורת חדשה</label><input id="remText" type="text" placeholder="לדוגמה: לבדוק מטווחים">
-   <div class="grid2"><div><label>תאריך</label><input id="remDate" type="date"></div><div><label>שעה (רשות)</label><input id="remTime" type="time"></div></div>
-   <button class="primary" style="width:100%;margin-top:12px" onclick="addReminder()">שמירת תזכורת</button>
-  </div>
-  <div id="reminders"></div>
-  <div class="card"><label>הערות כלליות</label><textarea id="generalNotes" placeholder="רשום הערות, חסמים ומשימות להמשך..."></textarea><button class="secondary" style="margin-top:10px" onclick="saveNotes()">שמירת הערות</button></div>
-  <div class="card"><b>גיבוי נתונים</b><p class="muted">אפשר לייצא עותק של הנתונים לקובץ JSON לשמירה. המידע נשמר בדפדפן במכשיר הזה.</p><button class="secondary" onclick="exportData()">ייצוא גיבוי</button> <button class="danger" onclick="clearAll()">מחיקת כל הנתונים</button></div>
- </section>
+<nav>
+<button onclick="show('daily')">יומי</button>
+<button onclick="show('weekly')">שבועי</button>
+<button onclick="show('tasks')">משימות</button>
+<button onclick="show('notes')">הערות</button>
+</nav>
+
+<section id="daily" class="active">
+<h2>צ'קליסט יומי</h2>
+<div class="card">
+<p id="count"></p>
+<progress id="progress" max="8" value="0"></progress>
+<div id="checklist"></div>
+<button onclick="resetDaily()">איפוס יום</button>
+</div>
+</section>
+
+<section id="weekly">
+<h2>תכנון שבועי</h2>
+<div id="days"></div>
+</section>
+
+<section id="tasks">
+<h2>משימות כלליות</h2>
+<div class="card">
+<input id="task" type="text" placeholder="משימה חדשה">
+<input id="due" type="date">
+<button onclick="addTask()">הוספת משימה</button>
+</div>
+<div id="taskList"></div>
+</section>
+
+<section id="notes">
+<h2>הערות אישיות</h2>
+<div class="card">
+<textarea id="memo" placeholder="הערות כלליות"></textarea>
+<button onclick="saveNotes()">שמירה</button>
+</div>
+</section>
 </main>
-<footer><button class="primary" onclick="showTab('home')">⌂　חזרה למסך הבית</button></footer>
+
 <script>
-const dailyTasks=["לוודא שכל החיילים מדווחים דוח 1","בדיקת נכונות ושלמות דיווח דוח 1","בדיקת נוכחות וכוח אדם","בדיקת תורנויות","תמונת מצב של חמשת המסוקים","מעקב אחר משימות אחזקה פתוחות","חצימות יומיות לפי הנוהל","עדכון משימות פתוחות ותכנון למחר"];
-const days=[
-["ראשון – פתיחת שבוע",["וידוא הגעת החיילים ודיגום","דוח 1 לכולם ובדיקת נכונות","בדיקת תורנויות וחלוקת משימות","תמונת מצב חמשת המסוקים"]],
-["שני – עבודה ומעקב",["דוח 1 לכולם","מעקב אחזקה וקמפוס","בדיקת ציוד קרקע וחצימות","בדיקת משימות פתוחות"]],
-["שלישי – יום בקרה",["דוח 1 לכולם","בדיקת מטווחים לחודש קדימה","בדיקת פגי תוקף חדר כלים","מעבר על תוקפים וחתימות ברישומים הרשמיים"]],
-["רביעי – השלמות",["דוח 1 לכולם","השלמת משימות פתוחות","בדיקת ציוד קרקע","הכנת תוכנית ליום חמישי"]],
-["חמישי – סגירת שבוע",["דוח 1 לכולם","בדיקת דיגום לפני יציאה","בדיקת תורנויות וכיסוי","סיכום משימות פתוחות והעברת אחריות","הכנת רשימת פתיחה ליום ראשון"]]
+const $=id=>document.getElementById(id);
+const read=(k,d)=>JSON.parse(localStorage.getItem(k)||JSON.stringify(d));
+const save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+
+const items=[
+'בדיקת משימות היום',
+'מעבר על דיווחים כלליים',
+'בדיקת לוח זמנים',
+'מעקב אחר משימות פתוחות',
+'בדיקת מועדי יעד',
+'תיאומים כלליים',
+'סיכום התקדמות',
+'תכנון למחר'
 ];
-const tasks=[
-"1. דוח 1 – לוודא דיווח נכון ושלם של כולם מדי יום",
-"2. מטווחים – לוודא תוקף לפחות חודש קדימה ולשלוח לפי התהליך היחידתי",
-"3. תורנויות – מעקב ותכנון מראש",
-"4. קמפוס – מעקב השלמה לכל החיילים",
-"5. חדר כלים – הוצאת רשימת פגי תוקף חודש קדימה",
-"6. חצימות יומיות – ציוד קרקע, נע, דחף ועמדות דלק",
-"7. הגעה בזמן ודיגום לפני יציאה",
-"8. מעבר על המסוקים – פגי תוקף וחתימות לפי מערכות ונהלים"
-];
-const defaultState={daily:{},week:{},aircraft:Array(5).fill(""),people:[],reminders:[],notes:""};
-let state={...defaultState,...JSON.parse(localStorage.getItem("ccState")||"{}")};
-function save(){localStorage.setItem("ccState",JSON.stringify(state));renderAll()}
-function showTab(id){document.querySelectorAll(".panel").forEach(x=>x.classList.toggle("active",x.id===id));document.querySelectorAll(".tab").forEach(x=>x.classList.toggle("active",x.dataset.tab===id));}
-document.getElementById("tabs").addEventListener("click",e=>{let b=e.target.closest("[data-tab]");if(b)showTab(b.dataset.tab)});
-function renderDaily(){let done=Object.values(state.daily).filter(Boolean).length;document.getElementById("dailyPill").textContent=done+"/8";document.getElementById("dailyBar").style.width=(done/8*100)+"%";document.getElementById("dailyList").innerHTML=dailyTasks.map((t,i)=>`<label class="task ${state.daily[i]?'done':''}"><input type="checkbox" ${state.daily[i]?'checked':''} onchange="state.daily[${i}]=this.checked;save()"><span>${t}</span></label>`).join("");document.getElementById("dailyCount").textContent=done+"/8"}
-function renderWeek(){let n=0,total=0;document.getElementById("weekList").innerHTML=days.map((d,i)=>`<div class="card day"><h3>${d[0]}</h3>${d[1].map((t,j)=>{total++;let k=i+"-"+j;if(state.week[k])n++;return `<label class="task ${state.week[k]?'done':''}"><input type="checkbox" ${state.week[k]?'checked':''} onchange="state.week['${k}']=this.checked;save()"><span>${t}</span></label>`}).join("")}</div>`).join("");document.getElementById("weekPill").textContent=n+" הושלמו";document.getElementById("weekCount").textContent=n}
-function renderAircraft(){document.getElementById("aircraftList").innerHTML=state.aircraft.map((v,i)=>`<div class="card"><b>מסוק ${i+1}</b><label>תיאומים / חסמים ניהוליים</label><textarea onchange="state.aircraft[${i}]=this.value;persist()" placeholder="הערה כללית בלבד...">${escapeHtml(v)}</textarea></div>`).join("")}
-function renderPeople(){document.getElementById("peopleCount").textContent=state.people.length;document.getElementById("peopleList").innerHTML=state.people.map((p,i)=>`<div class="card"><div class="row"><b>${escapeHtml(p.name)}</b><button class="danger" onclick="removePerson(${i})">הסרה</button></div><div class="muted">${escapeHtml(p.role||"ללא תחום אחריות")} · קמפוס: ${escapeHtml(p.campus)} · תורנות: ${escapeHtml(p.duty||"לא הוזן")}</div></div>`).join("")||'<div class="empty">עדיין לא נוספו חיילים.</div>'}
-function renderReminders(){document.getElementById("reminders").innerHTML=state.reminders.map((r,i)=>`<div class="card"><div class="row"><b>${escapeHtml(r.text)}</b><button class="danger" onclick="removeReminder(${i})">מחיקה</button></div><div class="muted">${r.date||"ללא תאריך"} ${r.time||""}</div></div>`).join("")||'<div class="empty">אין תזכורות שמורות.</div>';document.getElementById("notesCount").textContent=state.reminders.length}
-function renderAll(){renderDaily();renderWeek();renderAircraft();renderPeople();renderReminders();document.getElementById("generalNotes").value=state.notes}
-function persist(){localStorage.setItem("ccState",JSON.stringify(state))}
-function escapeHtml(s){return String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function resetDaily(){if(confirm("לאפס את הצ'קליסט היומי?")){state.daily={};save()}}
-function resetWeek(){if(confirm("לאפס את סימוני השבוע?")){state.week={};save()}}
-function addPerson(){let name=document.getElementById("personName").value.trim();if(!name)return alert("יש להזין שם.");if(state.people.length>=15)return alert("אפשר להוסיף עד 15 חיילים.");state.people.push({name,role:personRole.value,campus:personCampus.value,duty:personDuty.value});["personName","personRole","personDuty"].forEach(id=>document.getElementById(id).value="");save()}
-function removePerson(i){state.people.splice(i,1);save()}
-function addReminder(){let text=remText.value.trim();if(!text)return alert("יש להזין תוכן לתזכורת.");state.reminders.push({text,date:remDate.value,time:remTime.value});remText.value="";remDate.value="";remTime.value="";save()}
-function removeReminder(i){state.reminders.splice(i,1);save()}
-function saveNotes(){state.notes=generalNotes.value;persist();alert("ההערות נשמרו במכשיר.")}
-function exportData(){let blob=new Blob([JSON.stringify(state,null,2)],{type:"application/json"});let a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="command-center-backup.json";a.click();URL.revokeObjectURL(a.href)}
-function clearAll(){if(confirm("למחוק את כל הנתונים שנשמרו באפליקציה?")){state=JSON.parse(JSON.stringify(defaultState));save()}}
-document.getElementById("todayLabel").textContent=new Intl.DateTimeFormat("he-IL",{weekday:"long",day:"numeric",month:"long"}).format(new Date());
-if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
-renderAll();
+
+let checks=read('checks',[]);
+let tasks=read('tasks',[]);
+
+function show(id){
+document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+$(id).classList.add('active');
+}
+
+function renderDaily(){
+$('checklist').replaceChildren();
+items.forEach((t,i)=>{
+const l=document.createElement('label');
+const c=document.createElement('input');
+c.type='checkbox';
+c.checked=!!checks[i];
+c.onchange=()=>{
+checks[i]=c.checked;
+save('checks',checks);
+renderDaily();
+};
+l.append(c,document.createTextNode(' '+t));
+$('checklist').append(l);
+});
+let n=checks.filter(Boolean).length;
+$('count').textContent=n+' מתוך 8 הושלמו';
+$('progress').value=n;
+}
+
+function resetDaily(){
+if(confirm('לאפס את היום?')){
+checks=[];
+save('checks',checks);
+renderDaily();
+}
+}
+
+['ראשון','שני','שלישי','רביעי','חמישי'].forEach((d,i)=>{
+let box=document.createElement('div');
+box.className='card';
+let h=document.createElement('h3');
+h.textContent='יום '+d;
+let a=document.createElement('textarea');
+a.placeholder='תכנון ליום '+d;
+a.value=read('day'+i,'');
+a.oninput=()=>save('day'+i,a.value);
+box.append(h,a);
+$('days').append(box);
+});
+
+function addTask(){
+if(!$('task').value.trim())return;
+tasks.push({
+text:$('task').value,
+date:$('due').value
+});
+save('tasks',tasks);
+$('task').value='';
+renderTasks();
+}
+
+function renderTasks(){
+$('taskList').replaceChildren();
+tasks.forEach((t,i)=>{
+let box=document.createElement('div');
+box.className='card';
+let p=document.createElement('p');
+p.textContent=t.text+' | '+t.date;
+let b=document.createElement('button');
+b.textContent='הושלם';
+b.onclick=()=>{
+tasks.splice(i,1);
+save('tasks',tasks);
+renderTasks();
+};
+box.append(p,b);
+$('taskList').append(box);
+});
+}
+
+function saveNotes(){
+save('memo',$('memo').value);
+alert('נשמר');
+}
+
+$('memo').value=read('memo','');
+$('date').textContent=new Date().toLocaleDateString('he-IL');
+renderDaily();
+renderTasks();
 </script>
-</body></html>
+</body>
+</html>
